@@ -1,3 +1,5 @@
+"use client";
+
 import { motion } from "framer-motion";
 
 export default function Home() {
@@ -13,5 +15,4 @@ export default function Home() {
       </motion.h1>
       <p className="mt-4 text-xl text-gray-600">Product Designer & Developer</p>
     </main>
-  );
-}
+  );}
