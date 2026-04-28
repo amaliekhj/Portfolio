@@ -32,8 +32,8 @@ export default function Home() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="text-xl md:text-2xl text-gray-500 max-w-2xl leading-relaxed"
         >
-          Currently focusing on creating simple, human-centric interfaces 
-          at the intersection of design and code.
+          Currently studying Cognitive Systems
+          and Interactive Media
         </motion.p>
       </section>
 
